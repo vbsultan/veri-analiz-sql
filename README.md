@@ -6,6 +6,11 @@ SQL ile e-ticaret satış verileri analizi üzerine bir örnek projedir.
 Gerçek iş sorularını yanıtlamak için SQL sorguları yazıldı ve analiz gerçekleştirildi.
 
 sql soru örnekleri ve cevapları 
+
+
+
+
+
 Create table Customers (
     CustomersID int AUTO_INCREMENT PRIMARY KEY,
     CustomersName VARCHAR(30) NOt null,
